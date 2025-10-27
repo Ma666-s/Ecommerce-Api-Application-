@@ -1,0 +1,11 @@
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\Ecommerce_Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\Ecommerce_Domain.AssemblyInfoInputs.cache
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\Ecommerce_Domain.AssemblyInfo.cs
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\Ecommerce_Domain.csproj.CoreCompileInputs.cache
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\bin\Debug\net9.0\Ecommerce_Domain.deps.json
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\bin\Debug\net9.0\Ecommerce_Domain.dll
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\bin\Debug\net9.0\Ecommerce_Domain.pdb
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\Ecommerce_Domain.dll
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\refint\Ecommerce_Domain.dll
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\Ecommerce_Domain.pdb
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Domain\obj\Debug\net9.0\ref\Ecommerce_Domain.dll

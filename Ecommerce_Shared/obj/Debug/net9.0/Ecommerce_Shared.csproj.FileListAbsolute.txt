@@ -1,0 +1,11 @@
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\bin\Debug\net9.0\Ecommerce_Shared.deps.json
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\bin\Debug\net9.0\Ecommerce_Shared.dll
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\bin\Debug\net9.0\Ecommerce_Shared.pdb
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\Ecommerce_Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\Ecommerce_Shared.AssemblyInfoInputs.cache
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\Ecommerce_Shared.AssemblyInfo.cs
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\Ecommerce_Shared.csproj.CoreCompileInputs.cache
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\Ecommerce_Shared.dll
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\refint\Ecommerce_Shared.dll
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\Ecommerce_Shared.pdb
+E:\Route\backend\API\EcommerceSolution\Ecommerce_Shared\obj\Debug\net9.0\ref\Ecommerce_Shared.dll

@@ -1,0 +1,17 @@
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\bin\Debug\net9.0\Ecommerce_Presentation.deps.json
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\bin\Debug\net9.0\Ecommerce_Presentation.dll
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\bin\Debug\net9.0\Ecommerce_Presentation.pdb
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\bin\Debug\net9.0\Ecommerce_Abstraction.dll
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\bin\Debug\net9.0\Ecommerce_Shared.dll
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\bin\Debug\net9.0\Ecommerce_Abstraction.pdb
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\bin\Debug\net9.0\Ecommerce_Shared.pdb
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerce_Presentation.csproj.AssemblyReference.cache
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerce_Presentation.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerce_Presentation.AssemblyInfoInputs.cache
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerce_Presentation.AssemblyInfo.cs
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerce_Presentation.csproj.CoreCompileInputs.cache
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerc.C07570E0.Up2Date
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerce_Presentation.dll
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\refint\Ecommerce_Presentation.dll
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\Ecommerce_Presentation.pdb
+E:\Route\backend\API\EcommerceSolution\Infrastructure\Ecommerce_Presentation\obj\Debug\net9.0\ref\Ecommerce_Presentation.dll

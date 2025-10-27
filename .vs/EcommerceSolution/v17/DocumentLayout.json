@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Route\\backend\\API\\EcommerceSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|e:\\route\\backend\\api\\ecommercesolution\\infrastructure\\ecommerce_persistence\\seed\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|solutionrelative:infrastructure\\ecommerce_persistence\\seed\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|e:\\route\\backend\\api\\ecommercesolution\\core\\ecommerce_domain\\contracts\\seed\\idataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|solutionrelative:core\\ecommerce_domain\\contracts\\seed\\idataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|e:\\route\\backend\\api\\ecommercesolution\\core\\ecommerce_domain\\models\\products\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|solutionrelative:core\\ecommerce_domain\\models\\products\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|e:\\route\\backend\\api\\ecommercesolution\\core\\ecommerce_domain\\models\\products\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|solutionrelative:core\\ecommerce_domain\\models\\products\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|e:\\route\\backend\\api\\ecommercesolution\\core\\ecommerce_domain\\models\\products\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|solutionrelative:core\\ecommerce_domain\\models\\products\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|e:\\route\\backend\\api\\ecommercesolution\\core\\ecommerce_domain\\base_entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E09B2-83EF-4B49-A2A5-614486687A15}|Core\\Ecommerce_Domain\\Ecommerce_Domain.csproj|solutionrelative:core\\ecommerce_domain\\base_entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|e:\\route\\backend\\api\\ecommercesolution\\infrastructure\\ecommerce_persistence\\data\\types.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|solutionrelative:infrastructure\\ecommerce_persistence\\data\\types.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|e:\\route\\backend\\api\\ecommercesolution\\infrastructure\\ecommerce_persistence\\data\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|solutionrelative:infrastructure\\ecommerce_persistence\\data\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2DB9870-EF23-4389-9532-0C8FE89C05A4}|Ecommerce_web\\Ecommerce_web.csproj|e:\\route\\backend\\api\\ecommercesolution\\ecommerce_web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2DB9870-EF23-4389-9532-0C8FE89C05A4}|Ecommerce_web\\Ecommerce_web.csproj|solutionrelative:ecommerce_web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2DB9870-EF23-4389-9532-0C8FE89C05A4}|Ecommerce_web\\Ecommerce_web.csproj|e:\\route\\backend\\api\\ecommercesolution\\ecommerce_web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B2DB9870-EF23-4389-9532-0C8FE89C05A4}|Ecommerce_web\\Ecommerce_web.csproj|solutionrelative:ecommerce_web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|e:\\route\\backend\\api\\ecommercesolution\\infrastructure\\ecommerce_persistence\\contexts\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|solutionrelative:infrastructure\\ecommerce_persistence\\contexts\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|e:\\route\\backend\\api\\ecommercesolution\\infrastructure\\ecommerce_persistence\\configurations\\productconfig\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B02243-50F6-4653-8608-69F50F9F9EB0}|Infrastructure\\Ecommerce_Persistence\\Ecommerce_Persistence.csproj|solutionrelative:infrastructure\\ecommerce_persistence\\configurations\\productconfig\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "types.json",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Data\\types.json",
+              "RelativeDocumentMoniker": "Infrastructure\\Ecommerce_Persistence\\Data\\types.json",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Data\\types.json",
+              "RelativeToolTip": "Infrastructure\\Ecommerce_Persistence\\Data\\types.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T20:40:45.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "products.json",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Data\\products.json",
+              "RelativeDocumentMoniker": "Infrastructure\\Ecommerce_Persistence\\Data\\products.json",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Data\\products.json",
+              "RelativeToolTip": "Infrastructure\\Ecommerce_Persistence\\Data\\products.json",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAQwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T20:40:26.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataSeeding.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Seed\\DataSeeding.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Ecommerce_Persistence\\Seed\\DataSeeding.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Seed\\DataSeeding.cs",
+              "RelativeToolTip": "Infrastructure\\Ecommerce_Persistence\\Seed\\DataSeeding.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwD0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:42:44.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDataSeeding.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Contracts\\Seed\\IDataSeeding.cs",
+              "RelativeDocumentMoniker": "Core\\Ecommerce_Domain\\Contracts\\Seed\\IDataSeeding.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Contracts\\Seed\\IDataSeeding.cs",
+              "RelativeToolTip": "Core\\Ecommerce_Domain\\Contracts\\Seed\\IDataSeeding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:40:15.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Ecommerce_web\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce_web\\Program.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Ecommerce_web\\Program.cs",
+              "RelativeToolTip": "Ecommerce_web\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:22:41.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Ecommerce_web\\appsettings.json",
+              "RelativeDocumentMoniker": "Ecommerce_web\\appsettings.json",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Ecommerce_web\\appsettings.json",
+              "RelativeToolTip": "Ecommerce_web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T19:19:46.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Configurations\\ProductConfig\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Ecommerce_Persistence\\Configurations\\ProductConfig\\ProductConfiguration.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Configurations\\ProductConfig\\ProductConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Ecommerce_Persistence\\Configurations\\ProductConfig\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:06:43.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StoreDbContext.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Contexts\\StoreDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Ecommerce_Persistence\\Contexts\\StoreDbContext.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Infrastructure\\Ecommerce_Persistence\\Contexts\\StoreDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Ecommerce_Persistence\\Contexts\\StoreDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:01:58.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Models\\Products\\ProductType.cs",
+              "RelativeDocumentMoniker": "Core\\Ecommerce_Domain\\Models\\Products\\ProductType.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Models\\Products\\ProductType.cs",
+              "RelativeToolTip": "Core\\Ecommerce_Domain\\Models\\Products\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:55:36.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductBrand.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Models\\Products\\ProductBrand.cs",
+              "RelativeDocumentMoniker": "Core\\Ecommerce_Domain\\Models\\Products\\ProductBrand.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Models\\Products\\ProductBrand.cs",
+              "RelativeToolTip": "Core\\Ecommerce_Domain\\Models\\Products\\ProductBrand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:53:46.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Models\\Products\\Product.cs",
+              "RelativeDocumentMoniker": "Core\\Ecommerce_Domain\\Models\\Products\\Product.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Models\\Products\\Product.cs",
+              "RelativeToolTip": "Core\\Ecommerce_Domain\\Models\\Products\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:42:25.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Base_Entity.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Base_Entity.cs",
+              "RelativeDocumentMoniker": "Core\\Ecommerce_Domain\\Base_Entity.cs",
+              "ToolTip": "E:\\Route\\backend\\API\\EcommerceSolution\\Core\\Ecommerce_Domain\\Base_Entity.cs",
+              "RelativeToolTip": "Core\\Ecommerce_Domain\\Base_Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:37:26.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

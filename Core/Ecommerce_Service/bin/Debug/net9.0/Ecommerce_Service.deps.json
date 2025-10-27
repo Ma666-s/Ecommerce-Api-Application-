@@ -1,0 +1,69 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Ecommerce_Service/1.0.0": {
+        "dependencies": {
+          "Ecommerce_Abstraction": "1.0.0",
+          "Ecommerce_Domain": "1.0.0"
+        },
+        "runtime": {
+          "Ecommerce_Service.dll": {}
+        }
+      },
+      "Ecommerce_Abstraction/1.0.0": {
+        "dependencies": {
+          "Ecommerce_Shared": "1.0.0"
+        },
+        "runtime": {
+          "Ecommerce_Abstraction.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ecommerce_Domain/1.0.0": {
+        "runtime": {
+          "Ecommerce_Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Ecommerce_Shared/1.0.0": {
+        "runtime": {
+          "Ecommerce_Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ecommerce_Service/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ecommerce_Abstraction/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ecommerce_Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ecommerce_Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

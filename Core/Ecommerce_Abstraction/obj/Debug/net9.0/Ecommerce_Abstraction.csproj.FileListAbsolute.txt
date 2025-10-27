@@ -1,0 +1,15 @@
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\bin\Debug\net9.0\Ecommerce_Abstraction.deps.json
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\bin\Debug\net9.0\Ecommerce_Abstraction.dll
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\bin\Debug\net9.0\Ecommerce_Abstraction.pdb
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\bin\Debug\net9.0\Ecommerce_Shared.dll
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\bin\Debug\net9.0\Ecommerce_Shared.pdb
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerce_Abstraction.csproj.AssemblyReference.cache
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerce_Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerce_Abstraction.AssemblyInfoInputs.cache
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerce_Abstraction.AssemblyInfo.cs
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerce_Abstraction.csproj.CoreCompileInputs.cache
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerc.C2BE88B4.Up2Date
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerce_Abstraction.dll
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\refint\Ecommerce_Abstraction.dll
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\Ecommerce_Abstraction.pdb
+E:\Route\backend\API\EcommerceSolution\Core\Ecommerce_Abstraction\obj\Debug\net9.0\ref\Ecommerce_Abstraction.dll

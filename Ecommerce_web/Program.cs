@@ -1,0 +1,46 @@
+
+using Ecommerce_Domain.Contracts.Seed;
+using Ecommerce_Persistence.Contexts;
+using Ecommerce_Persistence.Seed;
+using Microsoft.EntityFrameworkCore;
+
+namespace Ecommerce_web
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+
+            // Add services to the container.
+
+            builder.Services.AddControllers();
+            // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+            builder.Services.AddOpenApi();
+            builder.Services.AddDbContext<StoreDbContext>(options =>
+            {
+                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
+            });
+            builder.Services.AddScoped<IDataSeeding, DataSeeding>();
+            var app = builder.Build();
+            var scope = app.Services.CreateScope();
+            var objectSeeding = scope.ServiceProvider.GetRequiredService<IDataSeeding>();
+            objectSeeding.DataSeed();
+
+            // Configure the HTTP request pipeline.
+            if (app.Environment.IsDevelopment())
+            {
+                app.MapOpenApi();
+            }
+
+            app.UseHttpsRedirection();
+
+            app.UseAuthorization();
+
+
+            app.MapControllers();
+
+            app.Run();
+        }
+    }
+}
